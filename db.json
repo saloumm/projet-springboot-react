@@ -1,0 +1,28 @@
+{
+  "etudiants": [
+    {
+      "id": "1",
+      "nom": "Islem",
+      "age": 22,
+      "cours": "Informatique"
+    },
+    {
+      "nom": "Ayoub",
+      "age": 21,
+      "cours": "Mathématiques",
+      "id": "2"
+    },
+    {
+      "id": "0488",
+      "nom": "aziz",
+      "age": 25,
+      "cours": "java"
+    },
+    {
+      "nom": "mouna",
+      "age": 21,
+      "cours": "philo",
+      "id": "82e0"
+    }
+  ]
+}
